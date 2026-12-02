@@ -83,20 +83,7 @@ Qt / Qt Quick digital instrument cluster running on Raspberry Pi. Connects Ardui
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### [📡 BFMC — Vehicle Dashboard](https://github.com/BFMC2026-SEA-ME/seame_brain)
-
-**Team:** SEA:ME · BFMC 2026
-
-An adaptation of the official BFMC Brain project for the SEA:ME vehicle. Bridges ROS 2 Ackermann commands to vehicle control and displays camera frames, vehicle pose, planned paths, checkpoints, and computer health.
-
-`Python` `ROS 2` `WebSocket` `Vehicle Integration`
-
-[Team Repository](https://github.com/BFMC2026-SEA-ME/seame_brain) · [Personal Repository](https://github.com/jjangddung/seame_brain)
-
-</td>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
 ### [🚔 A-kiki — Eclipse SDV Hackathon](https://github.com/Eclipse-SDV-Hackathon-Chapter-Three/A-kiki)
 
