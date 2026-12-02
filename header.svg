@@ -1,0 +1,28 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280" role="img" aria-labelledby="title desc">
+  <title id="title">Dongmin Jang — Autonomous Driving and Embedded Systems</title>
+  <desc id="desc">A dark navy profile banner with teal circuit paths and a road motif.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#102b35"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="280" rx="18" fill="url(#bg)"/>
+  <g fill="none" stroke="#2dd4bf" stroke-width="1.5" opacity="0.2">
+    <path d="M600 0v48l70 70h230M690 0v38l70 70h140M900 180H720l-70 70H540"/>
+    <circle cx="670" cy="118" r="5"/><circle cx="720" cy="180" r="5"/>
+    <path d="M0 234h130l26-26h160"/>
+  </g>
+  <rect x="42" y="42" width="4" height="160" rx="2" fill="#2dd4bf"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="66" y="61" fill="#2dd4bf" font-size="12" letter-spacing="3">SOFTWARE THAT MOVES</text>
+    <text x="64" y="119" fill="#f0f6fc" font-size="46" font-weight="700">Dongmin Jang</text>
+    <text x="67" y="151" fill="#8bafbe" font-size="17">James Jang / @jjangddung</text>
+    <text x="67" y="193" fill="#d0dce5" font-size="16">Autonomous Driving · Embedded Systems · Vehicle Interfaces</text>
+    <text x="67" y="242" fill="#2dd4bf" font-size="12" letter-spacing="2">SEA:ME / BFMC 2026</text>
+  </g>
+  <g transform="translate(748 38)" fill="none" stroke-linecap="round">
+    <path d="M0 210L42 0M106 210L64 0" stroke="#426171" stroke-width="2"/>
+    <path d="M53 200V20" stroke="#2dd4bf" stroke-width="2" stroke-dasharray="12 16" opacity="0.65"/>
+  </g>
+</svg>
